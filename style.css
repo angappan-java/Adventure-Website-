@@ -1,0 +1,338 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body,html{
+    overflow-x: hidden;
+}
+header{
+     width:100vw;
+     height:100vh;
+     background-image: url(img/header.jpg!sw800);
+     background-position: bottom;
+     background-repeat: no-repeat;
+     background-size: cover;
+     display:flex;
+     align-items: flex-end;
+     justify-content: center;
+
+}
+a{
+    text-decoration: none;
+}
+.header-content{
+    margin-bottom: 150px;
+    color:whitesmoke;
+    text-align: center;
+}
+.header-content h2{
+ font-size: 4vmin;   
+}
+.line{
+    width:150px;
+    height: 4px;
+    background-color: #fc036b;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+.header-content h1{
+    font-size: 7vmin;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.ctn{
+    background-color: #fc036b;
+    padding: 8px 15px;
+    border-radius: 30px;
+    color:whitesmoke;
+    font-size: 20px;
+}
+/* nav style */
+.navbar{
+    position:absolute;
+    top:0;
+    left:0;
+    display: flex;
+    width:100%;
+    justify-content: space-between;
+    padding: 20px;
+    color:whitesmoke;
+}
+ul{
+    list-style-type: none;
+}
+.nav-link{
+    font-size: 20px;
+    display:flex;
+    align-items: center;
+}
+.nav-link li{
+    margin:0 30px;
+}
+.active{
+    color:#fc036b;
+    text-decoration: underline;
+    font-weight: bold;
+}
+.menu-button{
+   /* display:none; */
+   position:absolute;
+   top:30px;
+   right:30px;
+   height: 30px;
+   width:30px;
+   cursor: pointer;
+   color:whitesmoke;
+}
+/*  Events Section */
+section{
+    width:80%;
+    margin:80px auto;
+}
+.tittle{
+    text-align: center;
+    font-size: 4vmin;
+    color:#360969;
+    text-transform:uppercase;
+}
+.row img{
+    width:500px;
+    height:250px;
+}
+.row{
+    display: flex;
+    align-items: center;
+    width:100%;
+    justify-content: space-between;
+    
+}
+.row col{
+    display: flex;
+    width:50%;
+    flex-direction: column;
+    align-items: center;
+}
+.events .row{
+    margin-top:50px;
+}
+h4{
+    font-size: 4vmin;
+    color:#484872;
+    margin:20px auto;
+}
+p{
+        padding:0 10px;
+        color:#484872;
+}
+.events .ctn{
+    margin-top:30px;
+    display: inline-block;
+    
+}
+.explore{
+    width:100%;
+    background-image: url(img/img7.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover;
+    display: flex;
+    align-items: center;
+    opacity: 0.85;
+    background-blend-mode:color-burn;
+}
+.explore-content{
+    width:50%;
+    padding:50px;
+    color:whitesmoke;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.explore-content h1{
+    color:rgb(3, 80, 13);
+    font-size: 7vmin;
+}
+.explore-content .line{
+    margin-bottom: 50px;
+}
+.explore-content p{
+    color:black;
+    font-size: 30px;
+    font-weight: bold;
+}
+.explore-content .ctn{
+    display: inline-block;
+    margin-top: 40px;
+}
+/* Tours Section */
+.tours.row{
+    width:100%;
+}
+.tours h1{
+     font-size: 40px;
+     font-weight:bold;
+}
+.tours p{
+    font-size: 20px;
+    font-weight: bold;
+    padding:0;
+    margin:30px auto;
+}
+.content-col{
+    width:40%;
+}
+.image-col{
+    width:60%;
+}
+.image-gallery{
+    display:flex;
+    flex-wrap:wrap;
+    /* gap:10px; */
+    /* justify-content: flex-start; */
+}
+.image-gallery img{
+    width:250px;
+    height:150px;
+    margin:10px;
+    /* object-fit: cover; */
+}
+.tours .ctn{
+    display: inline-block;
+    margin-top:30px;
+}
+.content-col .line{
+    margin-left: -1px;;
+}
+.footer{
+    width:100%;
+    min-height:200px;
+    padding:20px 80px;
+    margin:0;
+    background:rgb(11, 7, 228);
+}
+.footer .link{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 30px;
+}
+.footer .foot-link li{
+    display:inline-block;
+    margin:5px 10px;
+}
+.footer p{
+    font-size:30px;
+    font-weight:bold;
+    color:darkorange;
+}
+.footer ul {
+    margin-top:40px;
+}
+.footer li a{
+    padding:0 30px;
+    color:whitesmoke;
+    
+}
+.footer a:hover{
+    background-color: white;
+    color:rgb(122, 5, 231);
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 20px;
+    
+}
+.copy{
+    text-align: center;
+    font-size:30px;
+    color:darkorange;
+    margin-top:20px;
+    margin-bottom: 40px;
+
+}
+
+/* media device */
+@media only screen and (max-width:850px) {
+    .navbar{
+        padding:0;
+    }
+    .logo{
+        position:absolute;
+        top:30px;
+        left:30px;
+    }
+    .nav-link{
+        flex-direction: column;
+        width:100%;
+        height: 100vh;
+        justify-content: center;
+        background:#484872;
+        margin-top:-900px;
+        transition:all 0.5s ease;
+    }
+    .nav-link li{
+        margin:30px auto;
+    }
+    .mobile-menu{
+        margin-top:0px;
+        border-bottom-right-radius: 30%;
+    }
+    /* Events */
+    .row{
+        flex-direction: column;
+    }
+    .row .col{
+        margin:20px auto;
+    }
+    .col img{
+        max-width:90%;
+    }
+    /* explore section */
+    .explore-content{
+        width:100%;
+    }
+    /* tours section */
+    .tours .col{
+           width:100%;
+    }
+    .image-gallery{
+        justify-content: center;
+        align-items: center;
+    }
+    .image-gallery img{
+        width:70%;
+    }
+    .footer .link,p,.copy{
+        font-size: 20px;
+        font-weight: lighter;
+    }
+
+}
+@media screen and (min-width:850px){
+    .menu-button{
+        display:none;
+    }
+}
+@media screen and (max-width:1270px){
+    .events .row{
+        display: flex;
+          gap:10px;
+    }
+}
+img{
+    transition: transform .3s ease;
+}
+img:hover{
+    transform: scale(1.1);
+}
+.ctn:hover{
+    background: whitesmoke;
+    color:#fc036b;
+    box-shadow:2px 2px 5px #00000056;
+}
+li:hover{
+    color: #fc036b;
+    cursor: pointer;
+}
